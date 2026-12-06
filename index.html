@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102a25">
+<title>কল্পনা | Studio & Xerox • Gift House</title>
+<meta name="description" content="কল্পনা স্টুডিও এন্ড জেরক্স এবং কল্পনা গিফট হাউস — রঘুনাথপুর, ঘাটাল। পরিষেবা ও অর্ডারের জন্য WhatsApp করুন।">
+<style>
+:root{--ink:#142b27;--green:#1d5a49;--mint:#e8f3ed;--gold:#d9ad58;--cream:#fbf8f0;--muted:#63736d;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"Noto Sans Bengali","Hind Siliguri",system-ui,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:rgba(16,42,37,.97);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 5px 25px #102a251c}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:13px 0}.brand{font-size:1.15rem;font-weight:900;letter-spacing:.2px}.brand small{display:block;color:#d9c28f;font-size:.72rem;font-weight:500;letter-spacing:1.5px}
+nav{display:flex;gap:20px;align-items:center;font-size:.92rem}nav a{opacity:.9}nav a:hover{color:#f0cb79}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#16834f;color:#fff;padding:12px 19px;border-radius:999px;font-weight:800;border:0;cursor:pointer;box-shadow:0 8px 20px #16834f26}.btn:hover{background:#106b40}.btn.gold{background:var(--gold);color:#192c25}.btn.outline{background:transparent;border:1px solid #cbd9d1;color:var(--ink);box-shadow:none}
+.hero{background:radial-gradient(circle at 80% 20%,#326b57 0,transparent 33%),linear-gradient(125deg,#102a25,#1c5141);color:#fff;padding:78px 0 72px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:35px}.eyebrow{color:#e9c77b;font-weight:800;letter-spacing:1.2px;font-size:.85rem}.hero h1{font-size:clamp(2.2rem,5vw,4.4rem);line-height:1.17;margin:12px 0 18px}.hero p{color:#e1ece6;max-width:650px;font-size:1.08rem}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.hero-card{background:#ffffff12;border:1px solid #ffffff30;border-radius:28px;padding:25px;backdrop-filter:blur(8px)}.hero-card .monogram{width:90px;height:90px;border:2px solid var(--gold);border-radius:25px;display:grid;place-items:center;color:#f2d58f;font-size:2.2rem;font-weight:900;margin-bottom:15px}.hero-card strong{font-size:1.2rem}.hero-card p{font-size:.94rem;margin-bottom:0}
+section{padding:68px 0}.section-head{text-align:center;margin:0 auto 34px;max-width:720px}.section-head .eyebrow{color:var(--green)}h2{font-size:clamp(1.8rem,3vw,2.6rem);line-height:1.25;margin:8px 0 10px}.section-head p,.muted{color:var(--muted)}
+.shop-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.shop-card{background:#fff;border:1px solid #e7e8df;border-radius:24px;padding:28px;box-shadow:0 12px 35px #203d2b0b}.shop-card.studio{border-top:5px solid var(--green)}.shop-card.gift{border-top:5px solid var(--gold)}.tag{display:inline-block;background:var(--mint);color:var(--green);padding:5px 12px;border-radius:30px;font-size:.8rem;font-weight:800}.gift .tag{background:#fbf1d9;color:#75531b}.shop-card h3{font-size:1.55rem;margin:13px 0 4px}.shop-card ul{padding-left:22px;color:#52645c}.shop-card li{margin:5px 0}.shop-card .btn{margin-top:12px}
+.services{background:#f0f5ef}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service{background:#fff;border:1px solid #e4e9e2;border-radius:18px;padding:20px}.service .ico{font-size:1.7rem}.service h3{margin:8px 0 5px;font-size:1.1rem}.service p{margin:0;color:var(--muted);font-size:.93rem}
+.order{background:#fff}.order-panel{background:linear-gradient(130deg,#eaf3ed,#fbf3df);border-radius:28px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}.order-panel h2{margin-top:0}.order-form{display:grid;gap:12px}.order-form input,.order-form select,.order-form textarea{width:100%;padding:13px 14px;border:1px solid #d6dfd8;border-radius:12px;font:inherit;background:#fff;color:var(--ink)}.order-form textarea{min-height:90px;resize:vertical}.order-form small{color:var(--muted)}
+.contact{background:#102a25;color:#fff}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}.contact p{color:#d6e3dc}.contact .details{display:grid;gap:10px}.contact .detail{padding:13px 16px;background:#ffffff10;border:1px solid #ffffff1b;border-radius:13px}
+footer{background:#0a1d19;color:#b9c9c0;text-align:center;padding:20px;font-size:.85rem}
+.float-wa{position:fixed;right:20px;bottom:20px;z-index:20;border-radius:50px;padding:14px 18px;background:#16834f;color:#fff;font-weight:900;box-shadow:0 8px 25px #0003}
+@media(max-width:760px){nav{display:none}.hero{padding:55px 0}.hero-grid,.shop-grid,.order-panel,.contact-grid{grid-template-columns:1fr}.hero-card{max-width:420px}.service-grid{grid-template-columns:1fr 1fr}section{padding:52px 0}.order-panel{padding:23px}}
+@media(max-width:430px){.service-grid{grid-template-columns:1fr}.brand{font-size:1rem}.hero h1{font-size:2.25rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+ <a class="brand" href="#home">কল্পনা <small>STUDIO • XEROX • GIFT HOUSE</small></a>
+ <nav><a href="#shops">আমাদের দোকান</a><a href="#services">পরিষেবা</a><a href="#order">WhatsApp অর্ডার</a><a href="#contact">যোগাযোগ</a></nav>
+ <a class="btn" href="https://wa.me/918345097714?text=%E0%A6%A8%E0%A6%AE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B0%2C%20%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE%20%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4">WhatsApp</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+ <div><div class="eyebrow">আপনার এলাকার নির্ভরযোগ্য ঠিকানা</div>
+ <h1>কল্পনা<br>স্টুডিও, জেরক্স<br>& গিফট হাউস</h1>
+ <p>ফটোগ্রাফি, প্রিন্টিং, জেরক্স, অনলাইন পরিষেবা এবং বিভিন্ন ধরনের উপহার সামগ্রী — সবকিছুর জন্য যোগাযোগ করুন কল্পনার সঙ্গে।</p>
+ <div class="hero-actions"><a class="btn gold" href="#shops">পরিষেবা দেখুন</a><a class="btn" href="https://wa.me/918345097714?text=%E0%A6%A8%E0%A6%AE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B0%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE%E0%A6%B0%20%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87%20%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A6%BE%E0%A6%AF%E0%A7%8B%E0%A6%97%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4">সরাসরি WhatsApp করুন</a></div>
+ </div>
+ <div class="hero-card"><div class="monogram">ক</div><strong>এক ঠিকানায় দুই পরিষেবা</strong><p>কল্পনা স্টুডিও এন্ড জেরক্স<br>কল্পনা গিফট হাউস</p><p>📍 রঘুনাথপুর, (ভাগীরথপুর চক), ঘাটাল, পশ্চিম মেদিনীপুর</p></div>
+</div></section>
+<section id="shops"><div class="wrap"><div class="section-head"><div class="eyebrow">OUR STORES</div><h2>আমাদের দোকান</h2><p>আপনার প্রয়োজন অনুযায়ী দোকান বেছে নিয়ে বিস্তারিত জানতে বা WhatsApp-এ যোগাযোগ করতে পারেন।</p></div>
+<div class="shop-grid">
+ <article class="shop-card studio"><span class="tag">STUDIO & XEROX</span><h3>কল্পনা স্টুডিও এন্ড জেরক্স</h3><p class="muted">ছবি, প্রিন্টিং, জেরক্স ও অনলাইন পরিষেবার জন্য।</p><ul><li>পাসপোর্ট সাইজ ও অন্যান্য মাপের ছবি</li><li>ফটো তোলা, ফটো প্রিন্ট ও এডিটিং</li><li>সাদা-কালো ও রঙিন জেরক্স</li><li>ডকুমেন্ট প্রিন্ট, স্ক্যান ও ল্যামিনেশন</li><li>ব্যানার ও পোস্টার ডিজাইন</li><li>অনলাইন ফর্ম ফিল-আপ ও আবেদন সংক্রান্ত কাজ</li></ul><a class="btn" href="https://wa.me/918345097714?text=%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE%20%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A7%81%E0%A6%A1%E0%A6%BF%E0%A6%93%20%E0%A6%8F%E0%A6%A8%E0%A7%8D%E0%A6%A1%20%E0%A6%9C%E0%A7%87%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A7%87%E0%Aর%20%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B7%E0%A7%87%E0%A6%AC%E0%A6%BE%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4">এই পরিষেবা জানতে WhatsApp করুন</a></article>
+ <article class="shop-card gift"><span class="tag">GIFT HOUSE</span><h3>কল্পনা গিফট হাউস</h3><p class="muted">প্রিয়জনের জন্য উপহার খুঁজুন কল্পনা গিফট হাউসে।</p><ul><li>বিভিন্ন ধরনের উপহার সামগ্রী</li><li>পছন্দের পণ্যের ছবি ও দাম WhatsApp-এ জেনে নিন</li><li>পণ্যের উপলভ্যতা ও অর্ডার সম্পর্কে সরাসরি কথা বলুন</li></ul><a class="btn gold" href="https://wa.me/918345097714?text=%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE%20%E0%A6%97%E0%A6%BF%E0%A6%AB%E0%A6%9F%20%E0%A6%B9%E0%A6%BE%E0%A6%89%E0%A6%B8%E0%A7%87%E0%A6%B0%20%E0%A6%AA%E0%A6%A3%E0%A7%8D%E0%A6%AF%20%E0%A6%93%20%E0%A6%A6%E0%A6%BE%E0%A6%AE%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4">গিফট সম্পর্কে জানতে WhatsApp করুন</a></article>
+</div></div></section>
+<section class="services" id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">WHAT WE OFFER</div><h2>জনপ্রিয় পরিষেবা</h2><p>আপনার প্রয়োজনীয় কাজের জন্য আমাদের সঙ্গে যোগাযোগ করুন।</p></div>
+<div class="service-grid">
+ <div class="service"><div class="ico">📸</div><h3>ফটোগ্রাফি ও ছবি</h3><p>পাসপোর্ট সাইজ ছবি, ফটো প্রিন্ট, এডিটিং ও ফ্রেম।</p></div>
+ <div class="service"><div class="ico">🖨️</div><h3>জেরক্স ও প্রিন্টিং</h3><p>কালার/ব্ল্যাক-অ্যান্ড-হোয়াইট জেরক্স, ডকুমেন্ট প্রিন্ট ও স্ক্যান।</p></div>
+ <div class="service"><div class="ico">💻</div><h3>অনলাইন পরিষেবা</h3><p>অনলাইন ফর্ম, আবেদন ও রেজিস্ট্রেশন সংক্রান্ত কাজ।</p></div>
+ <div class="service"><div class="ico">🎨</div><h3>ডিজাইন</h3><p>ব্যানার, পোস্টার ও ডিজিটাল প্রিন্টিংয়ের কাজ।</p></div>
+ <div class="service"><div class="ico">🎁</div><h3>উপহার সামগ্রী</h3><p>কল্পনা গিফট হাউসে উপহার সামগ্রী সম্পর্কে খোঁজ নিন।</p></div>
+ <div class="service"><div class="ico">💬</div><h3>WhatsApp যোগাযোগ</h3><p>পরিষেবা, দাম ও অর্ডার সম্পর্কে সরাসরি কথা বলুন।</p></div>
+</div></div></section>
+<section class="order" id="order"><div class="wrap"><div class="order-panel">
+ <div><div class="eyebrow">QUICK WHATSAPP ORDER</div><h2>WhatsApp-এ অর্ডার বা enquiry পাঠান</h2><p class="muted">নিচের তথ্য লিখে পাঠান। WhatsApp খুলবে এবং আপনার লেখা মেসেজ তৈরি হয়ে যাবে। পাঠানোর আগে আপনি নিজে দেখে নিতে পারবেন।</p><p><strong>ফোন:</strong> +91 83450 97714</p></div>
+ <form class="order-form" id="waForm"><input id="custName" placeholder="আপনার নাম" required><select id="shopType"><option value="কল্পনা স্টুডিও এন্ড জেরক্স">কল্পনা স্টুডিও এন্ড জেরক্স</option><option value="কল্পনা গিফট হাউস">কল্পনা গিফট হাউস</option></select><input id="item" placeholder="কী পরিষেবা বা পণ্য চাইছেন?" required><input id="qty" placeholder="পরিমাণ (প্রযোজ্য হলে)"><textarea id="note" placeholder="অতিরিক্ত তথ্য (ঐচ্ছিক)"></textarea><button class="btn" type="submit">WhatsApp-এ মেসেজ পাঠান</button><small>অর্ডার চূড়ান্ত করতে দোকান থেকে নিশ্চিতকরণ নেওয়া হবে।</small></form>
+</div></div></section>
+<section class="contact" id="contact"><div class="wrap contact-grid"><div><div class="eyebrow">GET IN TOUCH</div><h2>যোগাযোগ করুন</h2><p>পরিষেবা, পণ্যের দাম, অর্ডার বা দোকানে আসার আগে কিছু জানতে চাইলে WhatsApp করুন।</p><a class="btn gold" href="https://wa.me/918345097714">WhatsApp-এ কথা বলুন</a></div><div class="details"><div class="detail">📍 <strong>ঠিকানা</strong><br>রঘুনাথপুর, (ভাগীরথপুর চক), ঘাটাল, পশ্চিম মেদিনীপুর, পশ্চিমবঙ্গ</div><div class="detail">📞 <strong>মোবাইল / WhatsApp</strong><br>+91 83450 97714</div><div class="detail">🏪 <strong>দোকান</strong><br>কল্পনা স্টুডিও এন্ড জেরক্স • কল্পনা গিফট হাউস</div></div></div></section>
+</main>
+<footer>© <span id="year"></span> কল্পনা | Studio & Xerox • Gift House. সর্বস্বত্ব সংরক্ষিত।</footer>
+<a class="float-wa" href="https://wa.me/918345097714?text=%E0%A6%A8%E0%A6%AE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B0%2C%20%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE%E0%A6%A4%E0%A7%87%20%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A6%BE%E0%A6%AF%E0%A7%8B%E0%A6%97%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" aria-label="WhatsApp">✆ WhatsApp</a>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+document.getElementById('waForm').addEventListener('submit', function(e){
+ e.preventDefault();
+ const name=document.getElementById('custName').value.trim();
+ const shop=document.getElementById('shopType').value;
+ const item=document.getElementById('item').value.trim();
+ const qty=document.getElementById('qty').value.trim();
+ const note=document.getElementById('note').value.trim();
+ const msg=`নমস্কার, আমি ${name}।\\nদোকান: ${shop}\\nপ্রয়োজন: ${item}\\nপরিমাণ: ${qty || 'উল্লেখ করা হয়নি'}\\nঅতিরিক্ত তথ্য: ${note || 'নেই'}\\nদয়া করে বিস্তারিত জানাবেন।`;
+ window.open('https://wa.me/918345097714?text='+encodeURIComponent(msg),'_blank');
+});
+</script>
+</body></html>
